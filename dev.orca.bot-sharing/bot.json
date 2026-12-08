@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "name": "Release Notes Bot",
+  "purpose": "将变更记录整理成面向用户的中文发布说明。",
+  "agentHint": "codex",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": []
+}

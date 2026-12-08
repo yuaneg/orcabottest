@@ -1,10 +1,18 @@
 # Release Notes Bot
 
-将变更记录整理成面向用户的中文发布说明。角色和输出规则见 [SOUL.md](SOUL.md)。
+| 字段 | 值 |
+| --- | --- |
+| 名称 | Release Notes Bot |
+| 用途 | 将变更记录整理成面向用户的中文发布说明。 |
+| 建议 Agent | Codex |
+| 角色和输出规则 | [SOUL.md](SOUL.md) |
+| 分享包配置示例 | [bot.json](dev.orca.bot-sharing/bot.json) |
+
+`bot.json` 展示 Orca 分享包内的 Bot 元数据。原生链接导入会从 Orca 分享服务获取已发布的包。
 
 ## 在 Orca 中试用
 
-分享链接尚未发布。可以先把本仓库下载到本地，再在 Orca 选择 **Bots → + → New bot → Import from another app… → Another app…**，选择下载后解压的文件夹并确认迁移计划。
+分享链接尚未发布。可以先把本仓库下载到本地，再在 Orca 选择 **Bots → + → New bot → Import from another app… → Another app…**，选择下载后解压的文件夹，将新 Bot 命名为 **Release Notes Bot**，选择 **Codex**，再确认迁移计划。
 
 导入后，可以发送这条测试消息：
 
