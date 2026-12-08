@@ -23,3 +23,7 @@
 ## 发布安装链接
 
 在 Orca 中打开配置好 Soul 的 Bot，选择 **Share bot**，核对预览里的 Soul 后发布。将生成的分享链接添加到本页。访问者打开链接、预览并确认创建后，Orca 会将 Soul 带入新 Bot。
+
+## newCrm Agents 安装页
+
+[查看静态 HTML 源文件](newcrm-agents.html)。下载后直接用浏览器打开，或把文件部署到静态站点。四个安装按钮分别打开对应的 Orca 官方分享页。
