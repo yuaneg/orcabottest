@@ -12,7 +12,9 @@
 
 ## 在 Orca 中试用
 
-分享链接尚未发布。可以先把本仓库下载到本地，再在 Orca 选择 **Bots → + → New bot → Import from another app… → Another app…**，选择下载后解压的文件夹，将新 Bot 命名为 **Release Notes Bot**，选择 **Codex**，再确认迁移计划。
+[**在 Orca 中安装 Release Notes Bot**](https://share.orca.dev/bots/share/07317e564f7f447a90138ef918dca7d9)
+
+也可以复制上面的 Orca 分享链接，在桌面端选择 **Bots → + → 新建 Bot → 从链接创建**，预览名称与 Soul，然后确认创建。GitHub Raw 的文件地址仅用于查看配置。
 
 导入后，可以发送这条测试消息：
 
